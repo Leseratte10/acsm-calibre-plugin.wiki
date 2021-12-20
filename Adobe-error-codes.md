@@ -201,6 +201,10 @@ If you are the distributor, check the following things:
 * Make sure your fulfillment server has the correct certificate - for more details, see [E_LIC_LICENSE_SIGN_ERROR](#E_LIC_LICENSE_SIGN_ERROR)
 * Check the fulfillment log file for additional error messages.
 
+### E_ADEPT_JOINACCOUNTS_ANONYMOUS_USER
+
+This seems to happen if one of the two accounts during a JoinAccount workflow isn't an AdobeID, but an anonymous authorization. This is usually already filtered out by the Adobe server which doesn't even allow you to start that workflow in this case, so you should never see this error message (in theory). If you receive this error message in the Calibre plugin, please open a bug report.
+
 ### E_ADEPT_MISSING_ELEMENT
 
 If you're receiving this error in a known-good application (like ADE or this plugin), it usually means that the URLLink download link was corrupted or got trimmed. Try re-downloading the ACSM file. 
