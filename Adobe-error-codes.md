@@ -20,6 +20,8 @@ This error occurs when the RMSDK is unable to find a proper user record for book
 
 This error occurs with books with the new "school" licensing model which is only supported in RMSDK11 or newer. If you're trying to fulfill such a book in older versions, you'll receive this error message. You'll need to update to at least RMSDK11 / ADE 4.0 to be able to fulfill and open this book.  
 
+If you get this error with this plugin, please A) create a debug log, then B) download the book with a newer version of ADE, then C) please open a bug report and attach both the debug log and the ACSM file.
+
 ### E_ACT_TOO_MANY_ACTIVATIONS
 
 This error occurs while trying to authorize a new computer or eReader. It means that you've exceeded the maximum amount of devices on your account (which seems to be 6 computers + 6 eReaders, plus one additional computer and eReader each year). To fix this issue, you'll either need to use a new AdobeID (which would mean you no longer have access to the books linked to the previous AdobeID), or you can try contacting the [Adobe support](https://helpx.adobe.com/support/digital-editions.html) and ask them to reset the activation count for your AdobeID.
