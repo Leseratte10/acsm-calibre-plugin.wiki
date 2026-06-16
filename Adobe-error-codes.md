@@ -239,6 +239,10 @@ This means that the ACSM file you're trying to fulfill is expired. By default, A
 
 If you're the distributor, you can change the validity period in the ACS Admin Console, in the Distributor tab, in the section "Distributor Info". 
 
+### E_ADEPT_RESET_PW_REQUIRED
+
+This means that the server you're connecting to no longer has access to your password hash or is enforcing a password reset for another reason. If this is happening on the official Adobe servers, this is most likely due to the transition to ByteBooks beginning in June 2026. For more information please check [their website](https://dtsbytebooks.com/transition-help).
+
 ### E_ADEPT_SIGNIN_CONNECTION_EXCEPTION
 
 This error can occur if you're trying to sign in with a non-Adobe AdobeID (meaning, a Vendor ID). It usually means that the vendor's authentication server has an invalid SSL certificate. If you're an end user, there's not much you can do - try again later. If you're the Vendor ID operator, check the SSL certificate that your authentication server is using.
